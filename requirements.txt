@@ -1,0 +1,33 @@
+"""
+=============================================================================
+requirements.txt — Danh sách thư viện cần thiết
+=============================================================================
+
+Cài đặt bằng lệnh:
+    pip install -r requirements.txt
+
+Hoặc cài từng gói:
+    pip install torch torchvision  (xem pytorch.org để chọn version đúng)
+    pip install opencv-python numpy matplotlib pillow
+=============================================================================
+"""
+
+# Deep Learning Framework
+# Xem https://pytorch.org/get-started/locally/ để chọn phiên bản đúng
+# với CUDA version của bạn
+torch>=1.13.0
+torchvision>=0.14.0
+
+# Xử lý ảnh
+opencv-python>=4.5.0
+Pillow>=9.0.0
+
+# Tính toán khoa học
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Visualize
+matplotlib>=3.5.0
+
+# Tiện ích
+tqdm>=4.60.0
