@@ -156,6 +156,10 @@ checkpoints/
 outputs/
 logs/
 *.pth
+*.json
+
+# Ignore images generally but allow them in 'Du lieu'
 *.png
 *.jpg
-*.json
+!Du lieu/**/*.png
+!Du lieu/**/*.jpg

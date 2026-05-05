@@ -38,18 +38,21 @@ class Config:
     # ------------------------------------------------------------------ #
     # ĐƯỜNG DẪN DỮ LIỆU
     # ------------------------------------------------------------------ #
-    # Thay đổi BASE_DIR nếu bạn chạy ở máy khác
-    BASE_DIR    = r"D:\HOCMAY"
+    # Tự động lấy đường dẫn tuyệt đối của thư mục chứa file config.py
+    ROOT_DIR    = os.path.dirname(os.path.abspath(__file__))
+    
+    # Dữ liệu hiện tại nằm trong folder 'Du lieu' cùng cấp với config.py
+    DATA_DIR    = os.path.join(ROOT_DIR, "Du lieu")
 
-    TRAIN_IMG_DIR   = os.path.join(BASE_DIR, "Du lieu", "train", "imgs")
-    TRAIN_MASK_DIR  = os.path.join(BASE_DIR, "Du lieu", "train", "labels")
-    TEST_IMG_DIR    = os.path.join(BASE_DIR, "Du lieu", "test",  "imgs")
-    TEST_MASK_DIR   = os.path.join(BASE_DIR, "Du lieu", "test",  "labels")
+    TRAIN_IMG_DIR   = os.path.join(DATA_DIR, "train", "imgs")
+    TRAIN_MASK_DIR  = os.path.join(DATA_DIR, "train", "labels")
+    TEST_IMG_DIR    = os.path.join(DATA_DIR, "test",  "imgs")
+    TEST_MASK_DIR   = os.path.join(DATA_DIR, "test",  "labels")
 
     # Thư mục lưu kết quả
-    OUTPUT_DIR      = os.path.join(BASE_DIR, "CODE", "outputs")
-    CHECKPOINT_DIR  = os.path.join(BASE_DIR, "CODE", "checkpoints")
-    LOG_DIR         = os.path.join(BASE_DIR, "CODE", "logs")
+    OUTPUT_DIR      = os.path.join(ROOT_DIR, "outputs")
+    CHECKPOINT_DIR  = os.path.join(ROOT_DIR, "checkpoints")
+    LOG_DIR         = os.path.join(ROOT_DIR, "logs")
 
     # ------------------------------------------------------------------ #
     # THAM SỐ MODEL
